@@ -38,3 +38,14 @@ out/
 
 ### Kotlin ###
 .kotlin
+
+### Secretos Cognito / tokens (NO subir) ###
+evidence/*token*
+evidence/postman_tokens.txt
+evidence/token_response*.json
+evidence/HOSTED_UI_URL.txt
+evidence/abrir_login_cognito.html
+
+### Crash dumps JVM ###
+hs_err_*.log
+replay_*.log
